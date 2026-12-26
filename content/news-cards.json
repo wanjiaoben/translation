@@ -1,0 +1,49 @@
+{
+  "note": "Newest first. The home pages show the first 3. After editing run: node scripts/build-site-news.mjs",
+  "articles": [
+    {
+      "id": "BR-2026-135",
+      "date": "2026-12-26",
+      "title": {
+        "zh-hans": "日本翻译公司MetaReal推行「作业禁令」：人只做定问题、判断、与人打交道",
+        "zh-hant": "日本翻譯公司MetaReal推行「作業禁令」：人只做定問題、判斷、與人打交道",
+        "ja": "メタリアル「作業禁止令」正式導入　人が担うのは課題設定・判断・対人の3つ",
+        "en": "Japan's MetaReal bans human 'work': people keep only problem-setting, judgment and human contact"
+      },
+      "description": {
+        "zh-hans": "MetaReal 12月22日宣布，与子公司Rosetta全员正式导入「作业禁令」，12月16日起试行。",
+        "zh-hant": "MetaReal 12月22日宣布，與子公司Rosetta全員正式導入「作業禁令」，12月16日起試行。",
+        "ja": "メタリアルは12月22日、子会社ロゼッタを含む全社員を対象とする「作業禁止令」を正式導入したと発表した。",
+        "en": "MetaReal announced on December 22 that it has formally introduced a 'work ban' for all employees of itself and subsidiary Rosetta, after a trial from December 16."
+      },
+      "urls": {
+        "zh-hans": "https://nice.okinawa/zh-hans/news/metareal-work-ban-ai-december-2026/",
+        "zh-hant": "https://nice.okinawa/zh-hant/news/metareal-work-ban-ai-december-2026/",
+        "ja": "https://nice.okinawa/ja/news/metareal-work-ban-ai-december-2026/",
+        "en": "https://nice.okinawa/en/news/metareal-work-ban-ai-december-2026/"
+      }
+    },
+    {
+      "id": "BR-2026-133",
+      "date": "2026-12-26",
+      "title": {
+        "zh-hans": "外国人日语学习程序案公布：永住希望者最长620小时，目标2028年度试行",
+        "zh-hant": "外國人日語學習程序案公布：永住希望者最長620小時，目標2028年度試行",
+        "ja": "外国人の日本語・生活学習プログラム案、永住希望者は最長620時間　2028年度の試行を目指す",
+        "en": "Japan proposes Japanese-language and daily-life learning program for long-term residents, up to 620 hours for permanent-residency applicants"
+      },
+      "description": {
+        "zh-hans": "政府设置的有识者工作组12月25日公布报告，提出为中长期在留外国人创设「日语・生活学习程序」的方案。",
+        "zh-hant": "政府設置的有識者工作組12月25日公布報告，提出為中長期在留外國人創設「日語・生活學習程序」的方案。",
+        "ja": "政府が設置した有識者ワーキンググループは12月25日、中長期に在留する外国人を対象とする「日本語・生活学習プログラム」の案を盛り込んだ報告書を公表した。",
+        "en": "A government-appointed expert working group published a report on December 25 setting out a proposed Japanese-language and daily-life learning program for foreign nationals staying in Japan for the medium to long term."
+      },
+      "urls": {
+        "zh-hans": "https://nice.okinawa/zh-hans/news/japan-language-life-learning-program-proposal-620-hours-2026/",
+        "zh-hant": "https://nice.okinawa/zh-hant/news/japan-language-life-learning-program-proposal-620-hours-2026/",
+        "ja": "https://nice.okinawa/ja/news/japan-language-life-learning-program-proposal-620-hours-2026/",
+        "en": "https://nice.okinawa/en/news/japan-language-life-learning-program-proposal-620-hours-2026/"
+      }
+    }
+  ]
+}
