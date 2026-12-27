@@ -2,6 +2,28 @@
   "note": "Newest first. The home pages show the first 3. After editing run: node scripts/build-site-news.mjs",
   "articles": [
     {
+      "id": "HB-1049",
+      "date": "2026-12-27",
+      "title": {
+        "zh-hans": "BJT 题库开始按难度分级，新增 12 道有难度的题",
+        "zh-hant": "BJT 題庫開始按難度分級，新增 12 道有難度的題",
+        "ja": "BJT問題バンク、難易度によるレベル分けを開始　難しめの12問を追加",
+        "en": "BJT question bank begins rating questions by difficulty, adds 12 challenging new ones"
+      },
+      "description": {
+        "zh-hans": "我们的 BJT 题库开始按难度分级了：每道题都有自己的难度分。",
+        "zh-hant": "我們的 BJT 題庫開始按難度分級了：每道題都有自己的難度分。",
+        "ja": "私たちのBJT問題バンクは、難易度によるレベル分けを始めました。",
+        "en": "Our BJT question bank now rates questions by difficulty: every question has its own difficulty score."
+      },
+      "urls": {
+        "zh-hans": "https://nice.okinawa/zh-hans/news/bjt-question-bank-difficulty-rating-12-new-questions-2026/",
+        "zh-hant": "https://nice.okinawa/zh-hant/news/bjt-question-bank-difficulty-rating-12-new-questions-2026/",
+        "ja": "https://nice.okinawa/ja/news/bjt-question-bank-difficulty-rating-12-new-questions-2026/",
+        "en": "https://nice.okinawa/en/news/bjt-question-bank-difficulty-rating-12-new-questions-2026/"
+      }
+    },
+    {
       "id": "BR-2026-141",
       "date": "2026-12-27",
       "title": {
