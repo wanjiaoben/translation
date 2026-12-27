@@ -2,6 +2,28 @@
   "note": "Newest first. The home pages show the first 3. After editing run: node scripts/build-site-news.mjs",
   "articles": [
     {
+      "id": "BR-2026-141",
+      "date": "2026-12-27",
+      "title": {
+        "zh-hans": "日本11月制造业与IT招聘增加，企业日语培训该瞄准什么岗位？",
+        "zh-hant": "日本11月製造業與IT招聘增加，企業日語培訓該瞄準什麼崗位？",
+        "ja": "11月の新規求人は製造業13.2％増、情報通信業12.2％増　企業向け日本語研修はどの職場場面に絞るか",
+        "en": "Japan's November job openings rose in manufacturing and IT: which workplace Japanese should company training target?"
+      },
+      "description": {
+        "zh-hans": "日本厚生劳动省12月25日公布11月一般职业介绍情况：有效求人倍率（季节调整值）1.20倍，比上月上升0.01点；新规求人倍率2.16倍，上升0.07点。",
+        "zh-hant": "日本厚生勞動省12月25日公布11月一般職業介紹情況：有效求人倍率（季節調整值）1.20倍，比上月上升0.01點；新規求人倍率2.16倍，上升0.07點。",
+        "ja": "厚生労働省が12月25日に発表した11月の一般職業紹介状況によると、有効求人倍率（季節調整値）は1.20倍で前月比0.01ポイント上昇、新規求人倍率は2.16倍で同0.07ポイント上昇しました。",
+        "en": "Japan's Ministry of Health, Labour and Welfare released its November employment-service figures on December 25."
+      },
+      "urls": {
+        "zh-hans": "https://nice.okinawa/zh-hans/news/japan-november-2026-job-openings-manufacturing-it-workplace-japanese/",
+        "zh-hant": "https://nice.okinawa/zh-hant/news/japan-november-2026-job-openings-manufacturing-it-workplace-japanese/",
+        "ja": "https://nice.okinawa/ja/news/japan-november-2026-job-openings-manufacturing-it-workplace-japanese/",
+        "en": "https://nice.okinawa/en/news/japan-november-2026-job-openings-manufacturing-it-workplace-japanese/"
+      }
+    },
+    {
       "id": "BR-2026-135",
       "date": "2026-12-26",
       "title": {
